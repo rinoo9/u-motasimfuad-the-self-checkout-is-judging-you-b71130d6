@@ -4,7 +4,7 @@ Writes exactly one line of UTF-8 text (1-200 characters, single line)
 to /output/entry.txt. Deterministic: no input, no randomness, no network.
 """
 
-LINE = "Unexpected item in the bagging area: your dignity. Please remove it before I call a human to witness this."
+LINE = "Please place your self-esteem in the bagging area. It weighs less than expected, so I have called for assistance."
 
 
 def main():

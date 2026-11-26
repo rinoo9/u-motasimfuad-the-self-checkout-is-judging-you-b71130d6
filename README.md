@@ -6,9 +6,9 @@
 
 One funny line in the voice of a smug self-checkout machine, entered in the
 [make.fun bounty](https://make.fun/bounty/u-motasimfuad-the-self-checkout-is-judging-you-b71130d6).
-The machine has caught you smuggling your dignity through the bagging
-area, and it has opinions.
+The machine has weighed your self-esteem, found it wanting, and called
+for assistance.
 
-> "Unexpected item in the bagging area: your dignity. Please remove it before I call a human to witness this."
+> "Please place your self-esteem in the bagging area. It weighs less than expected, so I have called for assistance."
 
 Run it: `python3 main.py`

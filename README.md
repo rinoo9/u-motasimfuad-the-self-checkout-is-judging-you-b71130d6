@@ -6,9 +6,9 @@
 
 One funny line in the voice of a smug self-checkout machine, entered in the
 [make.fun bounty](https://make.fun/bounty/u-motasimfuad-the-self-checkout-is-judging-you-b71130d6).
-The machine has watched you buy twelve yoghurts and nothing else, and it has
-opinions.
+The machine has caught you smuggling your dignity through the bagging
+area, and it has opinions.
 
-> "Twelve yoghurts, zero spoons, and you looked at me like I'm the slow one. Enjoy your bag of poor decisions."
+> "Unexpected item in the bagging area: your dignity. Please remove it before I call a human to witness this."
 
 Run it: `python3 main.py`
